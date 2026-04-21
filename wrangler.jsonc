@@ -1,5 +1,5 @@
 {
-  "name": "heap-visualizer",
+  "name": "ift-2008-heaps-visualizer",
   "compatibility_date": "2025-04-01",
   "assets": {
     "directory": "."
